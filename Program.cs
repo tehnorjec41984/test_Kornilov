@@ -1,4 +1,5 @@
-﻿while (true)
+﻿//version 2.0
+while (true)
 {
     string s = Console.ReadLine();
     bool IsPalindrom = true;
